@@ -1,5 +1,7 @@
 # Hin ist nicht zurück – Trefferzeit einer Irrfahrt auf Netzen – Streamlit-Demo
 
+**[→ Demo live ausprobieren](https://sebastianhanisch-trefferzeit-demo.streamlit.app/)**
+
 Erste Demo der Reihe „Irrfahrten auf Netzen: von der Trefferzeit bis zum lokalen Schnitt“ (Bereich Graphentheorie), ihr Ausgangspunkt. Eine **Irrfahrt** (random walk) geht in jedem
 Schritt gleich wahrscheinlich zu einem Nachbarn; die **Trefferzeit** (hitting time) H(u,v) ist die erwartete Zahl der Schritte von u bis zum ersten Besuch von v. Die Demo zeigt,
 dass Hin- und Rückweg im Allgemeinen verschieden lang sind, dass sich trotzdem alle Plätze widerspruchsfrei reihen lassen, was eine neue Kante ändert und warum Probeläufe
